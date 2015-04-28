@@ -42,7 +42,7 @@ Jedan od važnijih delova Bootstrap-a je grid sistem. U Bootstrapu stranica se p
 [[Ovde može slika http://getbootstrap.com/css/#grid-options]]
 
 ### Komponente
-U ovom delu se nalaze komponente koje nisu deo html a najčešće su korišćenje pri pisanju html koda. Između ostalog to su padajući meniji, grupisana dugmad, grupisana ulazna polja, paginacija itd. Tu se još nalaze i glyphs, biblioteka ikonica prikazana kao fontovi, tj. kao vektorska grafika.
+U ovom delu se nalaze css-ovi za najčešće korišćene komponente koje nisu sastavni deo html. Između ostalog to su padajući meniji, grupisana dugmad, grupisana ulazna polja, paginacija itd. Tu su još i glyphicons, biblioteka ikonica prikazana kao fontovi, tj. kao vektorska grafika.
 
 ### JavaScript
 Ovde se nalaze delovi javascript koda koji se mogu koristiti da bi se postigla dodatna dinamičnost na stranici, a da mi ne pišemo dodatni javascript kod. Između ostalog ovde se nalaze tabovi, modali, padajući meni, itd. Za korišćenje ovih delova javascript koda potrebna je biblioteka jQuery.
