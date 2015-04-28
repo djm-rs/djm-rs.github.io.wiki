@@ -1,6 +1,6 @@
 # Upotreba Bootstrap-a za brzi razvoj veb prezentacija
 
-[Slika bootatrap]
+[[Slika bootatrap]]
 
 Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html [stranica](http://info.cern.ch/) u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML pridružio se CSS i JavaScript, a sa razvojom ovih tehnologija razvijali su se i veb pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
 
@@ -31,10 +31,15 @@ Važna napomenaj:Ono što možete videti na kopiji sajta sadrži samo frontend, 
 
 
 ## Delovi Bootstrapa
-Bootstrap predstavlja veb frejmvork u kome se izdvajaju tri važne celine: CSS, komponente i Javascript.
+Bootstrap predstavlja veb frejmvork u kome se izdvajaju tri važne celine: CSS, veb komponente i Javascript.
 
 ### CSS
-U ovom delu se nalazi CSS za sve html tagove kao i CSS za grid sistem. U Bootstrapu stranica se posmatra kao niz redova (css klasa `.row`), a svaki red se deli u dvanaest kolona. Pri tome je moguće je da deo sadržaja zauzme više od jedne kolone. Na primer da red podelimo u dva dela levi i desni tako da levi sadrži osam kolona, a desni četiri kolone.  Ovo postižemo pomoću klasa `col-*-**`. Prilikom pisanja koda `*` zamenjuje se jednom od sledeće četiri vrednosti: `xs`, `sm`, `md` ili `lg` i ove vrednosti predstavljaju veličine ekrana za koje se prikazuje. `xs` se koristi za mobilne uređaje (širine manji od 768px), `sm` za tablete (širine veće od 768px a manje od 992px), `md` za računare (širine veće od 992px a manje od 1200px), i `lg` za velike ekrane (širine veće od 1200px). `**` zamenjujemo brojem od jedan do dvanaest. Prilikom deljenja redova važno je da suma bude jednaka dvanaest. Za gornji primer podele 8+4 za veliki ekrane koristili bismo css klase `.col-lg-8` i `.col-lg-4`. Prilikom podele na kolone moguće je kombinovati broj kolona koje određeni sadržaj zauzima zavisno od veličine ekrana na kojem će biti prkazan. Na primer da se koristi `col-sm-6 col-md-4`.
+U ovom delu se nalazi CSS za sve html5 tagove kao i CSS za grid sistem. 
+Bootstrap-ov css se odnosi na sve standardne html5 tagove. Tako da ako dodate Bootstrap u svoj projekat, bez navođenja ijedne css klase vaš veb stranica biće ulepšana Bootsrap-ovim css-om.
+
+Jedan od važnijih delova Bootstrap-a je grid sistem. U Bootstrapu stranica se posmatra kao niz redova (css klasa `.row`), a svaki red se deli u dvanaest kolona. Pri tome je moguće je da deo sadržaja zauzme više od jedne kolone. Na primer da red podelimo u dva dela levi i desni tako da levi sadrži osam kolona, a desni četiri kolone.  Ovo postižemo pomoću klasa `col-*-**`. Prilikom pisanja koda `*` zamenjuje se jednom od sledeće četiri vrednosti: `xs`, `sm`, `md` ili `lg` i ove vrednosti predstavljaju veličine ekrana za koje se prikazuje. `xs` se koristi za mobilne uređaje (širine manji od 768px), `sm` za tablete (širine veće od 768px a manje od 992px), `md` za računare (širine veće od 992px a manje od 1200px), i `lg` za velike ekrane (širine veće od 1200px). `**` zamenjujemo brojem od jedan do dvanaest. Prilikom deljenja redova važno je da suma bude jednaka dvanaest. Za gornji primer podele 8+4 za veliki ekrane koristili bismo css klase `.col-lg-8` i `.col-lg-4`. Prilikom podele na kolone moguće je kombinovati broj kolona koje određeni sadržaj zauzima zavisno od veličine ekrana na kojem će biti prkazan. Na primer da se koristi `col-sm-6 col-md-4`.
+
+[[Ovde može slika http://getbootstrap.com/css/#grid-options]]
 
 ### Komponente
 U ovom delu se nalaze komponente koje nisu deo html a najčešće su korišćenje pri pisanju html koda. Između ostalog to su padajući meniji, grupisana dugmad, grupisana ulazna polja, paginacija itd. U ovome delu se još nalaze i glyphs biblioteka ikonica prikazana kao fontovi, tj. kao vektorska grafika.
