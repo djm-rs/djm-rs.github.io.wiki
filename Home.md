@@ -13,11 +13,13 @@ Posledice ovog osetili su i krajnji proizvođači veb sadržaja: programeri. Jed
 Postavlja se pitanje kako ubrzati razvoj a postići zadovoljavajući kvalite?!
 
 Jedno od mogućih rešenja je Bootstrap.
-Najvažnijih karakteristik Bootstrap-a je postojanje podrške za sve veće veb pregledače, kako na računarima tako i na mobilnim platformama. Sledeća važna karakteristika je prilagodivi dizajn (responsive desig). Od verzije 3.0 Bootsrapima podržavaju "Mobile first" princip razvoja. U prevodu, prvo se radi razvoj za mobilne uređaje, a zatim i za veće ekrane.
 
 Twitter Bootstrap kako se često, pogrešno, naziva ovaj veb okvir (web framework) nastao je 2010 unutar kompanije Twitter za "lične" potreba. Vremenom je stekao popularnost u okviru same kompanije. 
 Sledeći važan korak bilo je objavljivanje Bootstrap-a na Github-u kao projekta otvorenog koda.
 Bootstrap je trenutno najpopularniji projekat na Github-u.
+
+Najvažnijih karakteristik Bootstrap-a je postojanje podrške za sve veće veb pregledače, kako na računarima tako i na mobilnim platformama. Sledeća važna karakteristika je prilagodivi dizajn (responsive desig). Od verzije 3.0 Bootsrapima podržavaju "Mobile first" princip razvoja. U prevodu, prvo se radi razvoj za mobilne uređaje, a zatim i za veće ekrane.
+
 
 ## Primer 
 Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, tokom jednog popodneva nastao je i sledeći sajt: [djm-rs.github.io](djm-rs.github.io).
