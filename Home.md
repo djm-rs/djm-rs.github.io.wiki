@@ -63,7 +63,7 @@ U svakom slučaju treba odrediti šta nam je potrebno i na osnovu toga odlučiti
 Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootstrap (komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, veb-okviri (tempate) i alati za razvoj aplikacija za koje se koristi Bootsrap.
 Primeri nadogradnje koje bih naveo su
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/),
-[Jasny Bootstratp](http://jasny.github.io/bootstrap/),
+[Jasny Bootstrap](http://jasny.github.io/bootstrap/),
 [Fuel UX](http://getfuelux.com/index.html),
 [Social Buttons](http://lipis.github.io/bootstrap-social/)
 
