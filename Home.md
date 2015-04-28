@@ -10,7 +10,7 @@ Spektar dijagonale monitora na kojima se prikazuje ovaj sadržaj trenutno se nal
 
 Posledice ovog osetili su i krajnji proizvođači veb-sadržaja: programeri. Jedan od glavnih zahteva koji se stavljaju da sav sadržaj bude "lepo" prikazan na svim pregledačima, a sve češće se čuje da tako bude i na ostalim uređajima, uz odgovarajući vizuelni ugođaj. I naravno, da to bude u što kraćem mogućem roku. 
 
-Postavlja se pitanje kako ubrzati razvoj a postići zadovoljavajući kvalite?!
+Postavlja se pitanje kako ubrzati razvoj a postići zadovoljavajući kvalitet?!
 
 Jedno od mogućih rešenja je Bootstrap.
 
@@ -63,7 +63,7 @@ U svakom slučaju treba odrediti šta nam je potrebno i na osnovu toga odlučiti
 Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootstrap (komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, veb-okviri (tempate) i alati za razvoj aplikacija za koje se koristi Bootsrap.
 Primeri nadogradnje koje bih naveo su
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/),
-[Jasny Bootsratp](http://jasny.github.io/bootstrap/),
+[Jasny Bootstratp](http://jasny.github.io/bootstrap/),
 [Fuel UX](http://getfuelux.com/index.html),
 [Social Buttons](http://lipis.github.io/bootstrap-social/)
 
@@ -75,7 +75,7 @@ Teme i veb-okviri (template) predstavljaju gotova rešenja koja možete doraditi
 
 Od alata bih naveo [Pingedno](http://pingendo.com/) koji je potrebno skinuti kod sebe na računar i instalirati, a koji predstavja "drag-and-drop" rešenje za pravljenje stranice slaganjem Bootstrap komponenti. 
 [Layout](http://www.layoutit.com/) koji je onlajn, tj. nije potrebno skinuti kod sebe na računar već možemo iz veb-pregledača.
-Pored ovih rešenja koja su besplatna postoje i koja se plaćaju.
+Pored ovih rešenja koja su besplatna postoje i ona koja se plaćaju.
 
 ## Ostali veb-okviri
 Najpoznatija alternativa Bootstrap-u je [Foundation](http://foundation.zurb.com/).
