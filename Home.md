@@ -19,7 +19,7 @@ Twitter Bootstrap kako se često, pogrešno, naziva ovaj veb okvir (web framewor
 Sledeći važan korak bilo je objavljivanje Bootstrap-a na Github-u kao projekta otvorenog koda.
 Bootstrap je trenutno najpopularniji projekat na Github-u.
 
-
+## Primer 
 Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, tokom jednog popodneva nastao je i sledeći sajt: [djm-rs.github.io](djm-rs.github.io).
 Pokušao sam da napravim kopiju sajta [itKonekt](it-konekt.com/sr).
 Kao osnovu za "plagijat" it-konekta poslužio sam se ovom [temom](startbootstrap.com/template-overviews/modern-business/).
@@ -28,23 +28,25 @@ Proces izrade stastojao se od toga da sam na "podlogu" dodavao komponetnte koje 
 Važna napomenaj:Ono što možete videti na kopiji sajta sadrži samo frontend, ali ne i bekend deo. Drugim rečima ne možete ostaviti komentar. 
 
 
+## Delovi Bootstrapa
 Bootstrap predstavlja veb frejmvork u kome se izdvajaju tri važne celine: CSS, komponente i Javascript.
-* CSS: 
+
+### CSS
 U ovom delu se nalazi CSS za sve html tagove kao i CSS za grid sistem. U Bootstrapu stranica se posmatra kao niz redova (css klasa `.row`), a svaki red se deli u dvanaest kolona. Pri tome je moguće je da deo sadržaja zauzme više od jedne kolone. Na primer da red podelimo u dva dela levi i desni tako da levi sadrži osam kolona, a desni četiri kolone.  Ovo postižemo pomoću klasa `col-*-**`. Prilikom pisanja koda `*` zamenjuje se jednom od sledeće četiri vrednosti: `xs`, `sm`, `md` ili `lg` i ove vrednosti predstavljaju veličine ekrana za koje se prikazuje. `xs` se koristi za mobilne uređaje (širine manji od 768px), `sm` za tablete (širine veće od 768px a manje od 992px), `md` za računare (širine veće od 992px a manje od 1200px), i `lg` za velike ekrane (širine veće od 1200px). `**` zamenjujemo brojem od jedan do dvanaest. Prilikom deljenja redova važno je da suma bude jednaka dvanaest. Za gornji primer podele 8+4 za veliki ekrane koristili bismo css klase `.col-lg-8` i `.col-lg-4`. Prilikom podele na kolone moguće je kombinovati broj kolona koje određeni sadržaj zauzima zavisno od veličine ekrana na kojem će biti prkazan. Na primer da se koristi `col-sm-6 col-md-4`.
-* Komponente:
+
+### Komponente
 U ovom delu se nalaze komponente koje nisu deo html a najčešće su korišćenje pri pisanju html koda. Između ostalog to su padajući meniji, grupisana dugmad, grupisana ulazna polja, paginacija itd. U ovome delu se još nalaze i glyphs biblioteka ikonica prikazana kao fontovi, tj. kao vektorska grafika.
-* JavaScript:
+
+### JavaScript
 Ovde se nalaze delovi javascript koda koji se mogu koristiti da bi se postigla dodatna dinamičnost na stranici, a da mi ne pišemo dodatni javascript kod. Između ostalog ovde se nalaze tabovi, modali, padajući meni, itd. Za korišćenje ovih delova javascript koda potrebna je biblioteka jQuery.
 
 
-Kako dodati Bootstrap u projekat?
-
+### Kako dodati Bootstrap u projekat?
 Jedan od načina dodavanja Bootstrap-a je da skinemo sve potrebne fajlove sa [sajta](http://getbootstrap.com/getting-started/#download) , raspakujete, a zatim ih dodate u svoj projekat.
 Drugi način je dodavanje je preko odgovarajućih CDN-ova.
 
 
-Bootstrap ili ne?
-
+## Bootstrap ili ne?
 Bootstrap predstavlja odlično rešenje ukoliko treba brzo da razvijemo neki sajt, razvijemo prototip ili da koristimo samo Bootstrap-ov grid sistem. U svakom slučaju, ukoliko poznajemo Bootstrap to ne znači da ne treba da poznajemo CSS i/ili JavaScript - već obrnuto. Bootstrap samo nudi odličan način da uštedimo naše vreme i ubrzamo razvoj, a da pri tome postignemo zadovoljavajući kvalitet napravljenog.
 Postoji i druga grupa koja smatra da ne treba da se koristi Bootstrap zbog glomaznosti, primene anti-paterna, i na kraju naš sadžaj biće isti kao i svi ostali koji koriste čist Bootstrap. 
 U svakom slučaju treba odrediti šta nam je potrebno i na osnovu toga odlučiti da li koristiti ili ne Bootstrap.
