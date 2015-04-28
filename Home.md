@@ -1,4 +1,4 @@
-Upotreba Bootstrap-a za brzi razvoj veb prezentacija
+# Upotreba Bootstrap-a za brzi razvoj veb prezentacija
 
 [Slika bootatrap]
 
@@ -28,49 +28,45 @@ Proces izrade stastojao se od toga da sam na "podlogu" dodavao komponetnte koje 
 Važna napomenaj:Ono što možete videti na kopiji sajta sadrži samo frontend, ali ne i bekend deo. Drugim rečima ne možete ostaviti komentar. 
 
 
-Od čega se stastoji bootstrap
 Bootstrap predstavlja veb frejmvork u kome se izdvajaju tri važne celine: CSS, komponente i Javascript.
-- CSS: 
+* CSS: 
 U ovom delu se nalazi CSS za sve html tagove kao i CSS za grid sistem. U Bootstrapu stranica se posmatra kao niz redova (css klasa `.row`), a svaki red se deli u dvanaest kolona. Pri tome je moguće je da deo sadržaja zauzme više od jedne kolone. Na primer da red podelimo u dva dela levi i desni tako da levi sadrži osam kolona, a desni četiri kolone.  Ovo postižemo pomoću klasa `col-*-**`. Prilikom pisanja koda `*` zamenjuje se jednom od sledeće četiri vrednosti: `xs`, `sm`, `md` ili `lg` i ove vrednosti predstavljaju veličine ekrana za koje se prikazuje. `xs` se koristi za mobilne uređaje (širine manji od 768px), `sm` za tablete (širine veće od 768px a manje od 992px), `md` za računare (širine veće od 992px a manje od 1200px), i `lg` za velike ekrane (širine veće od 1200px). `**` zamenjujemo brojem od jedan do dvanaest. Prilikom deljenja redova važno je da suma bude jednaka dvanaest. Za gornji primer podele 8+4 za veliki ekrane koristili bismo css klase `.col-lg-8` i `.col-lg-4`. Prilikom podele na kolone moguće je kombinovati broj kolona koje određeni sadržaj zauzima zavisno od veličine ekrana na kojem će biti prkazan. Na primer da se koristi `col-sm-6 col-md-4`.
-- Komponente:
+* Komponente:
 U ovom delu se nalaze komponente koje nisu deo html a najčešće su korišćenje pri pisanju html koda. Između ostalog to su padajući meniji, grupisana dugmad, grupisana ulazna polja, paginacija itd. U ovome delu se još nalaze i glyphs biblioteka ikonica prikazana kao fontovi, tj. kao vektorska grafika.
-- JavaScript:
+* JavaScript:
 Ovde se nalaze delovi javascript koda koji se mogu koristiti da bi se postigla dodatna dinamičnost na stranici, a da mi ne pišemo dodatni javascript kod. Između ostalog ovde se nalaze tabovi, modali, padajući meni, itd. Za korišćenje ovih delova javascript koda potrebna je biblioteka jQuery.
 
+
 Kako dodati Bootstrap u projekat?
-Jedan od načina dodavanja Bootstrap-a je da skinemo sve potrebne fajlove sa sajta http://getbootstrap.com/getting-started/#download , raspakujete, a zatim ih dodate u svoj projekat.
+
+Jedan od načina dodavanja Bootstrap-a je da skinemo sve potrebne fajlove sa [sajta](http://getbootstrap.com/getting-started/#download) , raspakujete, a zatim ih dodate u svoj projekat.
 Drugi način je dodavanje je preko odgovarajućih CDN-ova.
 
+
 Bootstrap ili ne?
+
 Bootstrap predstavlja odlično rešenje ukoliko treba brzo da razvijemo neki sajt, razvijemo prototip ili da koristimo samo Bootstrap-ov grid sistem. U svakom slučaju, ukoliko poznajemo Bootstrap to ne znači da ne treba da poznajemo CSS i/ili JavaScript - već obrnuto. Bootstrap samo nudi odličan način da uštedimo naše vreme i ubrzamo razvoj, a da pri tome postignemo zadovoljavajući kvalitet napravljenog.
 Postoji i druga grupa koja smatra da ne treba da se koristi Bootstrap zbog glomaznosti, primene anti-paterna, i na kraju naš sadžaj biće isti kao i svi ostali koji koriste čist Bootstrap. 
 U svakom slučaju treba odrediti šta nam je potrebno i na osnovu toga odlučiti da li koristiti ili ne Bootstrap.
 
-
-Primer visine slike
-Prilikom izrade kopije sajta it-konekt jedan od problema na koje sam naišao je prikaz slika 
-http://djm-rs.github.io/partners.html
-
-
-Bootstrap ekosistem
+## Bootstrap ekosistem
 Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootsrap (komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, templeti i aliati za razvoj aplikacija za koje se koristi Bootsrap.
 Primeri nadogradnje koje bih naveo su
-Font Awesome http://fortawesome.github.io/Font-Awesome/,
-Jasny Bootsratp http://jasny.github.io/bootstrap/
-Fuel UX http://getfuelux.com/index.html
-Social Buttons http://lipis.github.io/bootstrap-social/
+[Font Awesome](http://fortawesome.github.io/Font-Awesome/),
+[Jasny Bootsratp](http://jasny.github.io/bootstrap/),
+[Fuel UX](http://getfuelux.com/index.html),
+[Social Buttons](http://lipis.github.io/bootstrap-social/)
 
-Na ovome linku može se naći spisak resursa vezanih za Bootstrap http://bootsnipp.com/resources
+Na ovome linku može se naći [spisak resursa](http://bootsnipp.com/resources) vezanih za Bootstrap.
 
-Delovi koda (snippet) http://bootsnipp.com/
+Na ovom [sajtu](http://bootsnipp.com/) možete pronaći delove koda (snippet) napisane u Bootstrapu.
 
 Teme i okviri (template) predstavljaju gotova rešenja koja možete doraditi po vašoj potrebi. Pored besplatnih rešenja potoje i ona koja se plaćaju.
 
-Od alata bih naveo http://pingendo.com/ koji je potrebno skinuti kod sebe na računar, a koji predstavja "drag-and-drop" rešenje za pravljenje stranice slaganjem Bootstrap komponenti. 
-http://www.layoutit.com/ koji je onlaj, tj nije potrebno skinuti kod sebe na računar već možemo iz veb pregledača.
+Od alata bih naveo [Pingedno](http://pingendo.com/) koji je potrebno skinuti kod sebe na računar, a koji predstavja "drag-and-drop" rešenje za pravljenje stranice slaganjem Bootstrap komponenti. 
+[Layout](http://www.layoutit.com/) koji je onlaj, tj nije potrebno skinuti kod sebe na računar već možemo iz veb pregledača.
+Pored ovih rešenja koja su besplatna postoje i koja se plaćaju.
 
-
-Najpoznatiji alternativa Bootstrap-u je Fondation http://foundation.zurb.com/.
-Od veb okvira koji su vredni pažnje.
-- Ink http://ink.sapo.pt/ i 
-- Pure http://purecss.io/
+## Ostali veb okviri
+Najpoznatiji alternativa Bootstrap-u je [Fondation](http://foundation.zurb.com/).
+Od veb okvira koji su vredni pažnje su [Ink](http://ink.sapo.pt/) i [Pure](http://purecss.io/).
