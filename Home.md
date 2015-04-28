@@ -2,7 +2,7 @@ Upotreba Bootstrap-a za brzi razvoj veb prezentacija
 
 [Slika bootatrap]
 
-Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html stranica [http://info.cern.ch/] u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML pridružio se CSS i JavaScript, a sa razvojom ovih tehnologija razvijali su se i veb pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
+Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html [stranica](http://info.cern.ch/) u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML pridružio se CSS i JavaScript, a sa razvojom ovih tehnologija razvijali su se i veb pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
 
 U poslednjih nekoliko situacija je dodatno zakomplikovana pojavom laptopova, tableta i mobilnih uređaja. Istovremeno se razvijao i internet koji je postao pristupačan za velikom broju korisnika.
 Spektar dijagonale monitora nalazi se u opsegu od 3 do 27 inči.
@@ -20,10 +20,10 @@ Sledeći važan korak bilo je objavljivanje Bootstrap-a na Github-u kao projekta
 Bootstrap je trenutno najpopularniji projekat na Github-u.
 
 
-Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, tokom jednog popodneva nastao je i sledeći sajt: djm-rs.github.io
-Pokušao sam da napravim kopiju sajta it-konekt.com/sr.
-Kao osnovu za "plagijat" it-konekta poslužio sam se ovom temom startbootstrap.com/template-overviews/modern-business/
-Sav kod koji sam napisao možete da pronađete na mom github nalogu https://github.com/djm-rs/djm-rs.github.io
+Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, tokom jednog popodneva nastao je i sledeći sajt: [djm-rs.github.io](djm-rs.github.io).
+Pokušao sam da napravim kopiju sajta [itKonekt](it-konekt.com/sr).
+Kao osnovu za "plagijat" it-konekta poslužio sam se ovom [temom](startbootstrap.com/template-overviews/modern-business/).
+Sav kod koji sam napisao možete da pronađete na mom [github nalogu](https://github.com/djm-rs/djm-rs.github.io). 
 Proces izrade stastojao se od toga da sam na "podlogu" dodavao komponetnte koje su mi bile potrebne i sklanjao nepotrebno.
 Važna napomenaj:Ono što možete videti na kopiji sajta sadrži samo frontend, ali ne i bekend deo. Drugim rečima ne možete ostaviti komentar. 
 
