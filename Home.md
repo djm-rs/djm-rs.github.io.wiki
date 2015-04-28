@@ -18,7 +18,7 @@ Twitter Bootstrap kako se često, pogrešno, naziva ovaj veb okvir (web framewor
 Sledeći važan korak bilo je objavljivanje Bootstrap-a na Github-u kao projekta otvorenog koda.
 Bootstrap je trenutno najpopularniji projekat na Github-u.
 
-Najvažnijih karakteristik Bootstrap-a je postojanje podrške za sve veće veb pregledače, kako na računarima tako i na mobilnim platformama. Sledeća važna karakteristika je prilagodiv dizajn (responsive desig). Od verzije 3.0 Bootsrapima podržavaju "Mobile first" princip razvoja. U prevodu, prvo se radi razvoj za mobilne uređaje, a zatim i za veće ekrane.
+Najvažnijih karakteristika Bootstrap-a je postojanje podrške za sve veće veb pregledače, kako na računarima tako i na mobilnim platformama. Sledeća važna karakteristika je prilagodiv dizajn (responsive desig). Od verzije 3.0 Bootsrapima podržavaju "Mobile first" princip razvoja. U prevodu, prvo se radi razvoj za mobilne uređaje, a zatim i za veće ekrane.
 
 
 ## Primer 
@@ -37,7 +37,7 @@ Bootstrap predstavlja veb okvir u kome se izdvajaju tri važne celine: CSS, veb 
 U ovom delu se nalazi CSS za sve html5 tagove kao i CSS za grid sistem. 
 Bootstrap-ov css se odnosi na sve standardne html5 tagove. Tako da ako dodate Bootstrap u svoj projekat, bez navođenja ijedne css klase vaš veb stranica biće ulepšana Bootsrap-ovim css-om.
 
-Jedan od važnijih delova Bootstrap-a je grid sistem. U Bootstrapu stranica se posmatra kao niz redova (css klasa `.row`), a svaki red se deli u dvanaest kolona. Pri tome je moguće je da deo sadržaja zauzme više od jedne kolone. Na primer da red podelimo u dva dela levi i desni tako da levi sadrži osam kolona, a desni četiri kolone.  Ovo postižemo pomoću klasa `col-*-**`. Prilikom pisanja koda `*` zamenjuje se jednom od sledeće četiri vrednosti: `xs`, `sm`, `md` ili `lg` i ove vrednosti predstavljaju veličine ekrana za koje se prikazuje. `xs` se koristi za mobilne uređaje (širine manji od 768px), `sm` za tablete (širine veće od 768px a manje od 992px), `md` za računare (širine veće od 992px a manje od 1200px), i `lg` za velike ekrane (širine veće od 1200px). `**` zamenjujemo brojem od jedan do dvanaest. Prilikom deljenja redova važno je da suma bude jednaka dvanaest. Za gornji primer podele 8+4 za veliki ekrane koristili bismo css klase `.col-lg-8` i `.col-lg-4`. Prilikom podele na kolone moguće je kombinovati broj kolona koje određeni sadržaj zauzima zavisno od veličine ekrana na kojem će biti prkazan. Na primer da se koristi `col-sm-6 col-md-4`.
+Jedan od važnijih delova Bootstrap-a je grid sistem. U Bootstrapu stranica se posmatra kao niz redova (css klasa `.row`), a svaki red se deli u dvanaest kolona. Pri tome je moguće da deo sadržaja zauzme više od jedne kolone. Na primer da red podelimo u dva dela levi i desni tako da levi sadrži osam kolona, a desni četiri kolone.  Ovo postižemo pomoću klasa `col-*-**`. Prilikom pisanja koda `*` zamenjuje se jednom od sledeće četiri vrednosti: `xs`, `sm`, `md` ili `lg` i ove vrednosti predstavljaju veličine ekrana za koje se prikazuje. `xs` se koristi za mobilne uređaje (širine manji od 768px), `sm` za tablete (širine veće od 768px a manje od 992px), `md` za računare (širine veće od 992px a manje od 1200px), i `lg` za velike ekrane (širine veće od 1200px). `**` zamenjujemo brojem od jedan do dvanaest. Prilikom deljenja redova važno je da suma bude jednaka dvanaest. Za gornji primer podele 8+4 za veliki ekrane koristili bismo css klase `.col-lg-8` i `.col-lg-4`. Prilikom podele na kolone moguće je kombinovati broj kolona koje određeni sadržaj zauzima zavisno od veličine ekrana na kojem će biti prkazan. Na primer da se koristi `col-sm-6 col-md-4`.
 
 [[Ovde može slika http://getbootstrap.com/css/#grid-options]]
 
@@ -60,7 +60,7 @@ Postoji i druga grupa koja smatra da ne treba da se koristi Bootstrap zbog gloma
 U svakom slučaju treba odrediti šta nam je potrebno i na osnovu toga odlučiti da li koristiti ili ne Bootstrap.
 
 ## Bootstrap ekosistem
-Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootsrap (komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, templeti i aliati za razvoj aplikacija za koje se koristi Bootsrap.
+Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootstrap (komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, templeti i alati za razvoj aplikacija za koje se koristi Bootsrap.
 Primeri nadogradnje koje bih naveo su
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/),
 [Jasny Bootsratp](http://jasny.github.io/bootstrap/),
@@ -74,7 +74,7 @@ Na ovom [sajtu](http://bootsnipp.com/) možete pronaći delove koda (snippet) na
 Teme i okviri (template) predstavljaju gotova rešenja koja možete doraditi po vašoj potrebi. Pored besplatnih rešenja potoje i ona koja se plaćaju.
 
 Od alata bih naveo [Pingedno](http://pingendo.com/) koji je potrebno skinuti kod sebe na računar i instalirati, a koji predstavja "drag-and-drop" rešenje za pravljenje stranice slaganjem Bootstrap komponenti. 
-[Layout](http://www.layoutit.com/) koji je onlaj, tj nije potrebno skinuti kod sebe na računar već možemo iz veb pregledača.
+[Layout](http://www.layoutit.com/) koji je onlajn, tj nije potrebno skinuti kod sebe na računar već možemo iz veb pregledača.
 Pored ovih rešenja koja su besplatna postoje i koja se plaćaju.
 
 ## Ostali veb okviri
