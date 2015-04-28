@@ -22,8 +22,8 @@ Najvažnija karakteristika Bootstrap-a je postojanje podrške za sve veće veb-p
 
 
 ## Primer 
-Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, tokom jednog popodneva nastao je i sledeći sajt: [djm-rs.github.io](djm-rs.github.io).
-Pokušao sam da napravim kopiju sajta [itKonekt](it-konekt.com/sr).
+Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, tokom jednog popodneva nastao je i sledeći sajt: [djm-rs.github.io](http://djm-rs.github.io).
+Pokušao sam da napravim kopiju sajta [itKonekt](http://it-konekt.com/sr).
 Kao osnovu za "plagijat" it-konekta poslužio sam se ovom [temom](startbootstrap.com/template-overviews/modern-business/).
 Sav kod koji sam napisao možete da pronađete na mom [github nalogu](https://github.com/djm-rs/djm-rs.github.io). 
 Proces izrade stastojao se od toga da sam na "podlogu" dodavao komponente koje su mi bile potrebne i sklanjao nepotrebno.
