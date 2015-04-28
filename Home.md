@@ -2,11 +2,12 @@ Upotreba Bootstrap-a za brzi razvoj veb prezentacija
 
 [Slika bootatrap]
 
-Uvod:
-Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html stranica [http://info.cern.ch/] u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML pridružio se CSS i JavaScript, a sa njima su se razviljali i veb pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
+Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html stranica [http://info.cern.ch/] u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML pridružio se CSS i JavaScript, a sa razvojom ovih tehnologija razvijali su se i veb pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
+
 U poslednjih nekoliko situacija je dodatno zakomplikovana pojavom laptopova, tableta i mobilnih uređaja. Istovremeno se razvijao i internet koji je postao pristupačan za velikom broju korisnika.
 Spektar dijagonale monitora nalazi se u opsegu od 3 do 27 inči.
-Zahvaljujući ovim promenama računari su postali "vebcentrični" -- veb pregledač (web browser) postao je program koji najviše koristimo. 
+Zahvaljujući ovim promenama računari su postali "vebcentrični" -- veb pregledač (web browser) postao je program koji najviše koristimo.
+
 Posledice ovog osetili su i krajnji proizvođači veb sadržaja: programeri. Jedan od glavnih zahteva koji se stavljaju da sav sadržaj bude "lepo" prikazan na svim pregledačima, a sve češće se čuje da tako bude i na ostalim uređajima, uz odgovarajući vizuelni ugođaj. I naravno, da to bude u što kraćem mogućem roku. 
 
 Postavlja se pitanje kako ubrzati razvoj a postići zadovoljavajući kvalite?!
