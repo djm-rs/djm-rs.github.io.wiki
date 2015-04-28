@@ -49,7 +49,7 @@ Ovde se nalaze delovi javascript koda koji se mogu koristiti da bi se postigla d
 
 
 ### Kako dodati Bootstrap u projekat?
-Jedan od načina dodavanja Bootstrap-a je da skinemo sve potrebne fajlove sa [sajta](http://getbootstrap.com/getting-started/#download) , raspakujete, a zatim ih dodate u svoj projekat.
+Jedan od načina dodavanja Bootstrap-a je da skinemo sve potrebne fajlove sa [sajta](http://getbootstrap.com/getting-started/#download), raspakujete, a zatim ih dodate u svoj projekat.
 Drugi način je dodavanje je preko odgovarajućih CDN-ova.
 
 
@@ -78,5 +78,5 @@ Od alata bih naveo [Pingedno](http://pingendo.com/) koji je potrebno skinuti kod
 Pored ovih rešenja koja su besplatna postoje i koja se plaćaju.
 
 ## Ostali veb-okviri
-Najpoznatiji alternativa Bootstrap-u je [Fondation](http://foundation.zurb.com/).
+Najpoznatiji alternativa Bootstrap-u je [Foundation](http://foundation.zurb.com/).
 Od veb-okvira koji su vredni pažnje su [Ink](http://ink.sapo.pt/) i [Pure](http://purecss.io/).
