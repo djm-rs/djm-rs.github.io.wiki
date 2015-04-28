@@ -2,13 +2,13 @@
 
 [[Slika bootatrap]]
 
-Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html [stranica](http://info.cern.ch/) u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML-u su se pridružili CSS i JavaScript, a sa razvojom ovih tehnologija razvijali su se i veb-pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
+Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html [stranica](http://info.cern.ch/) u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML-u su se pridružili CSS i JavaScript, a razvojom ovih tehnologija razvijali su se i veb-pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
 
-U poslednjih nekoliko godina situacija je dodatno zakomplikovana pojavom laptopova, tableta i mobilnih uređaja. Istovremeno se razvijao i internet koji je postao pristupačan za velikom broju korisnika.
+U poslednjih nekoliko godina situacija je dodatno zakomplikovana pojavom laptopova, tableta i mobilnih uređaja. Istovremeno se razvijao i internet koji je postao pristupačan velikom broju korisnika.
 Zahvaljujući ovim promenama računari su postali "vebcentrični" -- veb-pregledač (web browser) postao je program koji najviše koristimo.
 Spektar dijagonale monitora na kojima se prikazuje ovaj sadržaj trenutno se nalazi u opsegu od 3 do 27 inča.
 
-Posledice ovog osetili su i krajnji proizvođači veb-sadržaja: programeri. Jedan od glavnih zahteva koji se stavljaju da sav sadržaj bude "lepo" prikazan na svim pregledačima, a sve češće se čuje da tako bude i na ostalim uređajima, uz odgovarajući vizuelni ugođaj. I naravno, da to bude u što kraćem mogućem roku. 
+Posledice ovog osetili su i krajnji proizvođači veb-sadržaja: programeri. Jedan od glavnih zahteva koji se postavljaju je da sav sadržaj bude "lepo" prikazan na svim pregledačima, a sve češće da tako bude i na ostalim uređajima, uz odgovarajući vizuelni ugođaj. I naravno, da to bude u što kraćem mogućem roku. 
 
 Postavlja se pitanje kako ubrzati razvoj a postići zadovoljavajući kvalitet?!
 
@@ -26,7 +26,7 @@ Kao primer brzog razvoja uz pomoć Bootstrap-a, a za potrebe ovog blog posta, to
 Pokušao sam da napravim kopiju sajta [itKonekt](http://it-konekt.com/sr).
 Kao osnovu za "plagijat" it-konekta poslužio sam se ovom [temom](http://startbootstrap.com/template-overviews/modern-business/).
 Sav kod koji sam napisao možete da pronađete na mom [github nalogu](https://github.com/djm-rs/djm-rs.github.io). 
-Proces izrade stastojao se od toga da sam na "podlogu" dodavao komponente koje su mi bile potrebne i sklanjao nepotrebno.
+Proces izrade se stastojao od toga da sam na "podlogu" dodavao komponente koje su mi bile potrebne i sklanjao nepotrebno.
 Važna napomena: Ono što možete videti na kopiji sajta sadrži samo frontend, ali ne i bekend deo. Drugim rečima ne možete ostaviti komentar, niti kreirati novi nalog.
 
 
