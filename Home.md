@@ -1,4 +1,4 @@
-# Upotreba Bootstrap-a za brzi razvoj veb prezentacija
+# Upotreba Bootstrap-a za brzi razvoj veb-prezentacija
 
 [[Slika bootatrap]]
 
