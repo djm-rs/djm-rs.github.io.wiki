@@ -5,17 +5,18 @@
 Od pojave veba (WWW) prošlo je nešto manje od 25 godina. Za većinu "običnih" korisnika pojam veba i interneta postao je sinonim. Od prvih html [stranica](http://info.cern.ch/) u CERN-u do danas desile su se mnoge promene. U međuvremenu HTML-u su se pridružili CSS i JavaScript, a razvojom ovih tehnologija razvijali su se i veb-pregledači Netscape, Opera, IE, Firefox, Chrome, i drugi.
 
 U poslednjih nekoliko godina situacija je dodatno zakomplikovana pojavom laptopova, tableta i mobilnih uređaja. Istovremeno se razvijao i internet koji je postao pristupačan velikom broju korisnika.
-Zahvaljujući ovim promenama računari su postali "vebcentrični" -- veb-pregledač (web browser) postao je program koji najviše koristimo.
+Zahvaljujući ovim promenama računari su postali "vebcentrični", veb-pregledač (web browser) postao je program koji najviše koristimo.
 Spektar dijagonale monitora na kojima se prikazuje ovaj sadržaj trenutno se nalazi u opsegu od 3 do 27 inča.
 
-Posledice ovog osetili su i krajnji proizvođači veb-sadržaja: programeri. Jedan od glavnih zahteva koji se postavljaju je da sav sadržaj bude "lepo" prikazan na svim pregledačima, a sve češće da tako bude i na ostalim uređajima, uz odgovarajući vizuelni ugođaj. I naravno, da to bude u što kraćem mogućem roku. 
+Posledice ovog osetili su i krajnji proizvođači veb-sadržaja - programeri. Jedan od glavnih zahteva koji se postavljaju je da sav sadržaj bude "lepo" prikazan na svim pregledačima, a od skora da tako bude i na ostalim uređajima, pre svega na tabletima i mobilnim. Sve to uz odgovarajući vizuelni ugođaj. 
+I naravno, da to bude u što kraćem mogućem roku. 
 
 Postavlja se pitanje kako ubrzati razvoj a postići zadovoljavajući kvalitet?!
 
 Jedno od mogućih rešenja je Bootstrap.
 
-Twitter Bootstrap kako se često, pogrešno, naziva ovaj veb-okvir (web framework) nastao je 2010 unutar kompanije Twitter za "lične" potrebe. Vremenom je stekao popularnost u okviru same kompanije. 
-Sledeći važan korak bilo je objavljivanje Bootstrap-a na Github-u kao projekta otvorenog koda.
+Twitter Bootstrap kako se često, pogrešno, naziva ovaj veb-okvir (web framework) nastao je 2010. unutar kompanije Twitter za "lične" potrebe. Vremenom je stekao popularnost u okviru same kompanije. 
+Sledeći važan korak bilo je objavljivanje Bootstrap-a na [Github-u](https://github.com/twbs/bootstrap) kao projekta otvorenog koda.
 Bootstrap je trenutno najpopularniji projekat na Github-u.
 
 Najvažnija karakteristika Bootstrap-a je postojanje podrške za sve veće veb-pregledače, kako na računarima tako i na mobilnim platformama. Sledeća važna karakteristika je prilagodljiv dizajn (responsive design). Od verzije 3.0 Bootsrapima podržavaju "Mobile first" princip razvoja. U prevodu, prvo se radi razvoj za mobilne uređaje, a zatim i za veće ekrane.
@@ -60,7 +61,7 @@ Postoji i druga grupa koja smatra da ne treba da se koristi Bootstrap zbog gloma
 U svakom slučaju treba odrediti šta nam je potrebno i na osnovu toga odlučiti da li koristiti ili ne Bootstrap.
 
 ## Bootstrap ekosistem
-Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootstrap (komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, veb-okviri (tempate) i alati za razvoj aplikacija za koje se koristi Bootsrap.
+Od pojave Bootstrap-a pa do danas stvorio se jedan mali "ekosistem" oko ovog projekta. Ovaj ekosistem čine nadogradnje na Bootstrap (veb-komponente koje ne postoje u orginalnom projektu), integracija sa Bootsrap-om, teme, veb-okviri (tempate) i alati za razvoj aplikacija za koje se koristi Bootsrap.
 Primeri nadogradnje koje bih naveo su
 [Font Awesome](http://fortawesome.github.io/Font-Awesome/),
 [Jasny Bootstrap](http://jasny.github.io/bootstrap/),
@@ -69,11 +70,11 @@ Primeri nadogradnje koje bih naveo su
 
 Na ovome linku može se naći [spisak resursa](http://bootsnipp.com/resources) vezanih za Bootstrap.
 
-Na ovom [sajtu](http://bootsnipp.com/) možete pronaći delove koda (snippet) napisane u Bootstrapu.
+Na ovom [sajtu](http://bootsnipp.com/) možete pronaći delove koda (code snippet) napisane u Bootstrapu.
 
 Teme i veb-okviri (template) predstavljaju gotova rešenja koja možete doraditi po vašoj potrebi. Pored besplatnih rešenja potoje i ona koja se plaćaju.
 
-Od alata bih naveo [Pingedno](http://pingendo.com/) koji je potrebno skinuti kod sebe na računar i instalirati, a koji predstavja "drag-and-drop" rešenje za pravljenje stranice slaganjem Bootstrap komponenti. 
+Od alata bih naveo [Pingedno](http://pingendo.com/) koji je potrebno skinuti kod sebe na računar i instalirati, a koji predstavja prevuci-i-pusti (drag-and-drop) rešenje za pravljenje stranice slaganjem Bootstrap komponenti. 
 [Layout](http://www.layoutit.com/) koji je onlajn, tj. nije potrebno skinuti kod sebe na računar već možemo iz veb-pregledača.
 Pored ovih rešenja koja su besplatna postoje i ona koja se plaćaju.
 
